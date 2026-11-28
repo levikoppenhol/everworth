@@ -1,0 +1,3 @@
+# Netlify serves only the public folder. The src folder stays private in the repository.
+[build]
+  publish = "public"
